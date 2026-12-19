@@ -1,7 +1,11 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T21:20:37.336Z",
+  "updatedAt": "2026-12-19T21:56:59.962Z",
   "players": [
+    {
+      "uuid": "8ecb2ab4-ad10-4cf0-bac2-79b7f72697c1",
+      "name": "cncbunniswag"
+    },
     {
       "uuid": "07ea7df6-f851-4539-94e2-49963c435fda",
       "name": "dualw"
