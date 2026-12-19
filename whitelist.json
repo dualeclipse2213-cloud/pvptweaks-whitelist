@@ -1,10 +1,14 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T19:02:25.926Z",
+  "updatedAt": "2026-12-19T19:45:13.276Z",
   "players": [
     {
       "uuid": "07ea7df6-f851-4539-94e2-49963c435fda",
       "name": "dualw"
+    },
+    {
+      "uuid": "2860e770-9d47-4ed2-9fef-d828c55581b1",
+      "name": "PumpkinIceSpiceD"
     }
   ]
 }
