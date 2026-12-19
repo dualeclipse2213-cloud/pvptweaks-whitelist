@@ -1,5 +1,10 @@
 {
   "version": 1,
-  "updatedAt": "1970-01-01T00:00:00.000Z",
-  "players": []
+  "updatedAt": "2026-12-19T19:02:25.926Z",
+  "players": [
+    {
+      "uuid": "07ea7df6-f851-4539-94e2-49963c435fda",
+      "name": "dualw"
+    }
+  ]
 }
