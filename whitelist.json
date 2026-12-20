@@ -1,7 +1,11 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T09:43:55.901Z",
+  "updatedAt": "2026-12-20T13:24:58.579Z",
   "players": [
+    {
+      "uuid": "54c78944-181e-4181-a56f-2c74956ed088",
+      "name": "4lexTopG"
+    },
     {
       "uuid": "7757ea16-09e3-4ae1-ac3a-6efdb22e2a4a",
       "name": "Calamity_Strike"
