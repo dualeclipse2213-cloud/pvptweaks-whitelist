@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T23:38:46.145Z",
+  "updatedAt": "2026-12-20T01:12:34.191Z",
   "players": [
     {
       "uuid": "8ecb2ab4-ad10-4cf0-bac2-79b7f72697c1",
@@ -17,6 +17,10 @@
     {
       "uuid": "2860e770-9d47-4ed2-9fef-d828c55581b1",
       "name": "L0qc"
+    },
+    {
+      "uuid": "0ce6cc69-2469-4ab9-b603-2afae16dae06",
+      "name": "oAa0"
     }
   ]
 }
