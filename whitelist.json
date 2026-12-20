@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T13:51:51.259Z",
+  "updatedAt": "2026-12-20T19:41:44.497Z",
   "players": [
     {
       "uuid": "5f07feee-9d56-4518-b51d-d2248953dd37",
@@ -37,6 +37,10 @@
     {
       "uuid": "c3c00d69-57e3-462c-a781-ae238b41e06a",
       "name": "rwxm"
+    },
+    {
+      "uuid": "d979887c-2210-4271-b4aa-2ba863284495",
+      "name": "SkyMance13"
     },
     {
       "uuid": "96d6a1c1-fda1-4189-b52e-48ded82e1e60",
