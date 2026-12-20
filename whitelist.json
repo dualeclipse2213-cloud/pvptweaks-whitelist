@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T20:22:32.828Z",
+  "updatedAt": "2026-12-20T21:51:06.965Z",
   "players": [
     {
       "uuid": "62d32635-612c-4ff5-b3c6-98cf2993899f",
@@ -33,6 +33,10 @@
     {
       "uuid": "2860e770-9d47-4ed2-9fef-d828c55581b1",
       "name": "L0qc"
+    },
+    {
+      "uuid": "2240934f-da6f-4fe2-8ee1-90b61df07ce7",
+      "name": "LicensedLawyer"
     },
     {
       "uuid": "0ce6cc69-2469-4ab9-b603-2afae16dae06",
