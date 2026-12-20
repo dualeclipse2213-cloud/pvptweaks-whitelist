@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T01:12:34.191Z",
+  "updatedAt": "2026-12-20T01:37:29.847Z",
   "players": [
     {
       "uuid": "8ecb2ab4-ad10-4cf0-bac2-79b7f72697c1",
@@ -21,6 +21,10 @@
     {
       "uuid": "0ce6cc69-2469-4ab9-b603-2afae16dae06",
       "name": "oAa0"
+    },
+    {
+      "uuid": "35b9d1c3-7cc1-4d6f-9396-056097474312",
+      "name": "WaffelLovesPizza"
     }
   ]
 }
