@@ -1,7 +1,11 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T01:37:29.847Z",
+  "updatedAt": "2026-12-20T04:30:39.003Z",
   "players": [
+    {
+      "uuid": "7757ea16-09e3-4ae1-ac3a-6efdb22e2a4a",
+      "name": "Calamity_Strike"
+    },
     {
       "uuid": "8ecb2ab4-ad10-4cf0-bac2-79b7f72697c1",
       "name": "cncbunniswag"
