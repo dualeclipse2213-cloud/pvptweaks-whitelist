@@ -1,7 +1,11 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T19:41:44.497Z",
+  "updatedAt": "2026-12-20T20:22:32.828Z",
   "players": [
+    {
+      "uuid": "62d32635-612c-4ff5-b3c6-98cf2993899f",
+      "name": "284O"
+    },
     {
       "uuid": "5f07feee-9d56-4518-b51d-d2248953dd37",
       "name": "2F1ypzz"
