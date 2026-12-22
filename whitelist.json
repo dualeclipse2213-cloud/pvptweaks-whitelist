@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T01:29:50.404Z",
+  "updatedAt": "2026-12-22T01:29:59.697Z",
   "players": [
     {
       "uuid": "ebe3f819-cd8a-48f7-9e1e-4752270c6bf5",
@@ -45,6 +45,10 @@
     {
       "uuid": "2240934f-da6f-4fe2-8ee1-90b61df07ce7",
       "name": "LicensedLawyer"
+    },
+    {
+      "uuid": "7438b001-f0a0-4726-873a-e340bb31ddd5",
+      "name": "Miscredited"
     },
     {
       "uuid": "0ce6cc69-2469-4ab9-b603-2afae16dae06",
